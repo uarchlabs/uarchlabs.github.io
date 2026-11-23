@@ -11,10 +11,10 @@ copyright: "Copyright 2026 Jeff Nye"
 <!-- Copyright (c) 2026 Jeff Nye, uarchlabs.com                 -->
 <!-- SPDX-FileCopyrightText: 2026 Jeff Nye <jeff@uarchlabs.com> -->
 
-title: "RAS -- Theory of Operation"
-author: Jeff Nye
-date: 2026-11-22
-copyright: "Copyright 2026 Jeff Nye"
+<!-- title: "RAS -- Theory of Operation" -->
+<!-- author: Jeff Nye -->
+<!-- date: 2026-11-22 -->
+<!-- copyright: "Copyright 2026 Jeff Nye" -->
 
 <!--
 [//]: # (header: ```)
