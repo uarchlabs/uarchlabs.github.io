@@ -6,19 +6,23 @@
     },
     { "id":    "docs",
       "label": "Docs and showcase",
-      "state": "active"
+      "state": "active",
+      "note":  "On holiday break, resuming January"
     },
     { "id":    "formal",
       "label": "Formal",
-      "state": "active"
+      "state": "active",
+      "note":  "On holiday break, resuming January"
     },
     { "id":    "performance",
       "label": "Performance",
-      "state": "active"
+      "state": "active",
+      "note":  "On holiday break, resuming January"
     },
     { "id":    "physical_design",
       "label": "Physical design",
-      "state": "active"
+      "state": "active",
+      "note":  "On holiday break, resuming January"
     },
     { "id":    "backend",
       "label": "Backend",
